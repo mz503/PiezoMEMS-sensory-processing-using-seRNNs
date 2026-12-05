@@ -50,6 +50,3 @@ The datasets are derived from the original instrument exports, not synthetic rep
 
 The sequences are computationally assembled from separate experimental recordings from one PMUT. Synthetic noise, computational spatial distances and post-training pruning do not demonstrate simultaneous sensing, physical wiring savings or measured power reduction. The fractional exponent is not a universally superior model; global validation selection favours the conventional formulation. The underlying voltage-comparison task has a last-stimulus shortcut; conditional memory testing addresses it. Early exploratory results use differing configurations and should not be pooled with final results. See per-phase notes.
 
-## Citation and review
-
-Use an anonymous reference during double-blind review only if permitted by the conference. This archive does not itself anonymise a GitHub account, commit history or hosting URL. Review data-sharing permissions and remaining metadata before publishing.
