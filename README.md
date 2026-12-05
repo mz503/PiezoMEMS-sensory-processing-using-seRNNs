@@ -1,6 +1,6 @@
 # Multimodal PiezoMEMS sensory processing using spatially embedded recurrent neural networks
 
-Anonymous reproducibility archive for a double-blind conference submission. The primary study is in `phase10/`; the preceding phases are retained as exploratory research history, not additional independent evidence.
+Anonymous reproducibility archive for a double-blind conference submission. The primary study is in `phase10xx/`; the preceding phases are retained as exploratory research history, not additional independent evidence.
 
 ## Quick start
 
